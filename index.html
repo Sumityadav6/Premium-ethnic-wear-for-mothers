@@ -97,7 +97,7 @@ footer a{color:#e8ddd0;text-decoration:none}
   <p class="section-sub">Pasand karein aur WhatsApp par order karein — paisa kapda milne par</p>
   <div class="filters">
     <button class="active" onclick="filterProducts('all',this)">Sab</button>
-    <button onclick="filterProducts('saree',this)">Saree</button>
+    
     <button onclick="filterProducts('suit',this)">Suit</button>
     <button onclick="filterProducts('kurti',this)">Kurti</button>
   </div>
@@ -139,10 +139,39 @@ footer a{color:#e8ddd0;text-decoration:none}
 <script>
 const WA = "918058301087";
 const products = [
-  {name:"Lavender Rayon 3 Piece Suit", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/078c600c-ec8f-40bd-bd09-f0c3eae2cc94.webp?w=480"},
-  {name:"Black Floral 3 Piece Suit", price:799, old:1199, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/40b793cc-30f8-402a-a821-40372f28c0ab.webp?w=480"},
-  {name:"Olive Floral Coord Set", price:1499, old:2199, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/64fb638c-5bde-4f0b-a330-5e0ebf930778.webp?w=480"},
-  {name:"Blue Cotton Kurti", price:499, old:799, cat:"kurti", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/c684e71d-f25d-41b5-a1fb-fb31f9a31dd7.webp?w=480"}
+  {name:"Lavender Rayon 3 Piece Suit", price:599, old:899, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/078c600c-ec8f-40bd-bd09-f0c3eae2cc94.webp?w=480"},
+  {name:"Black Floral 3 Piece Suit", price:499, old:799, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/40b793cc-30f8-402a-a821-40372f28c0ab.webp?w=480"},
+  {name:"Emerald Floral 3 Piece Suit", price:499, old:799, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/95def97e-fcaf-4925-bc2a-446ab5258de6.webp?w=480"},
+  {name:"Olive Floral 3 Piece Suit", price:599, old:899, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/9da75bd7-4abf-4301-a1f7-544334c23dd2.webp?w=480"},
+  {name:"Lavender Floral 3 Piece Suit", price:699, old:1099, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/62b2d924-92e8-477b-b1ad-41d478c639b9.webp?w=480"},
+  {name:"Sky Blue 3 Piece Suit", price:599, old:899, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/e0b966d7-08c2-49a5-9cb6-824f6c2cea55.webp?w=480"},
+  {name:"White Pink 3 Piece Suit", price:799, old:1199, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/5c461815-7794-4067-b8ab-9c1077ffb676.webp?w=480"},
+  {name:"Black Floral Rayon Suit", price:599, old:899, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/e31bef1c-78ea-4a4c-a3a6-e0a52cbf83fd.webp?w=480"},
+  {name:"Royal Blue 3 Piece Suit", price:699, old:1099, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/8bd661cb-6dec-4824-a7e4-9e86ac23fa39.webp?w=480"},
+  {name:"Mustard Rayon 3 Piece Suit", price:599, old:899, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/afaaaa72-25fa-4937-ae87-f6d1964085fc.webp?w=480"},
+  {name:"Pink Ivory 3 Piece Suit", price:699, old:1099, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/ce539030-b430-4856-9353-0e3dba62006e.webp?w=480"},
+  {name:"Olive Floral Coord Set", price:999, old:1499, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/64fb638c-5bde-4f0b-a330-5e0ebf930778.webp?w=480"},
+  {name:"Green Roman Silk Suit", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/ed0592c7-b2f2-4451-aadf-2fe941085c63.webp?w=480"},
+  {name:"Cream Embroidered Coord Set", price:699, old:1099, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/0ce09c6b-9f47-4b1a-8eab-141f91f4ceaa.webp?w=480"},
+  {name:"Blue Cotton Kurti", price:299, old:499, cat:"kurti", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/c684e71d-f25d-41b5-a1fb-fb31f9a31dd7.webp?w=480"},
+  {name:"Leaf Print Kurti", price:299, old:499, cat:"kurti", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/0a3fccba-3236-4c7f-9a4e-5b95a3719750.webp?w=480"},
+  {name:"Black Silk Blend Coord Set", price:699, old:1099, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/37ba12fc-8e0f-4189-8190-ce790fb1555a.webp?w=480"},
+  {name:"Elephant Cotton Coord Set", price:799, old:1199, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/dc6c7277-0caa-418b-919c-2902afd08bea.webp?w=480"},
+  {name:"Printed Green Kurti", price:299, old:499, cat:"kurti", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/82b6419c-d59b-4601-a28f-c8c390e21a0a.webp?w=480"},
+  {name:"Maroon Leaf Kurti", price:299, old:499, cat:"kurti", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/abfdf9f4-de02-4d7f-8494-3467c96f7bff.webp?w=480"},
+  {name:"Purple Cotton Kurti", price:299, old:499, cat:"kurti", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/da6c963a-06a0-473e-97a7-b318deb378f4.webp?w=480"},
+  {name:"Mustard Chanderi Coord Set", price:999, old:1499, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/1f9290dc-ab67-45a9-83dd-33e3e2533a89.webp?w=480"},
+  {name:"Roman Silk 3 Piece Suit", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/7d895d32-2878-4b23-a5b0-3250f69caba1.webp?w=480"},
+  {name:"Yellow Embroidered Suit Set", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/d834673e-83a8-4416-a6d4-35b1e271ffa2.webp?w=480"},
+  {name:"Orange Roman Silk Suit", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/8fb9a1e2-36a5-4c16-8ff1-81ca61bb30d1.webp?w=480"},
+  {name:"Lime White Suit Set", price:699, old:1099, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/ffb114a2-2bde-443f-8c82-549c9b26e362.webp?w=480"},
+  {name:"Orange Coord Set", price:999, old:1499, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/876e75f8-cab5-4566-b15c-f57c01b2bcd5.webp?w=480"},
+  {name:"Purple Roman Silk Set", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/a9b86bd6-8779-4a4c-9ab1-94b41a54da6c.webp?w=480"},
+  {name:"Blush Floral 3 Piece Suit", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/59b7e21b-8ecb-4613-8773-66575aa5a9e6.webp?w=480"},
+  {name:"Black Roman Silk Suit", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/d3361e78-5d35-4c3a-9e98-a5cc6216cd32.webp?w=480"},
+  {name:"Roman Silk Premium Suit", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/4df1da38-5914-4718-b7c3-13b154a70119.webp?w=480"},
+  {name:"Purple Floral Roman Silk Suit", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/f4484641-bb05-44c2-8d3a-5935432493af.webp?w=480"},
+  {name:"Teal Roman Silk Set", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/c047cfb4-c605-4b49-ba48-a95a4d82edf4.webp?w=480"}
 ];
 function render(list){
   document.getElementById('productGrid').innerHTML = list.map(p=>{

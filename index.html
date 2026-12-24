@@ -1,208 +1,169 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jyoti Cloths - Premium Ethnic Wear for Mothers</title>
-    <style>
-        :root {
-            --primary: #ff6b6b;
-            --secondary: #5f27cd;
-            --light: #f8f9fa;
-            --dark: #212529;
-        }
-        
-        body {
-            font-family: 'Poppins', sans-serif;
-            margin: 0;
-            padding: 0;
-            color: var(--dark);
-        }
-        
-        .navbar {
-            background-color: white;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            padding: 1rem 2rem;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        
-        .logo {
-            font-size: 1.8rem;
-            font-weight: 700;
-            color: var(--primary);
-            text-decoration: none;
-        }
-        
-        .hero {
-            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
-            background-size: cover;
-            background-position: center;
-            height: 80vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            text-align: center;
-        }
-        
-        .hero-content h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1rem;
-        }
-        
-        .btn {
-            padding: 0.8rem 2rem;
-            border-radius: 50px;
-            font-weight: 600;
-            text-decoration: none;
-            display: inline-block;
-        }
-        
-        .btn-primary {
-            background-color: var(--primary);
-            color: white;
-        }
-        
-        .section {
-            padding: 5rem 2rem;
-        }
-        
-        .section-title {
-            text-align: center;
-            margin-bottom: 3rem;
-            font-size: 2.5rem;
-        }
-        
-        .products {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 2rem;
-        }
-        
-        .product-card {
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            transition: transform 0.3s ease;
-            cursor: pointer;
-        }
-        
-        .product-card:hover {
-            transform: translateY(-10px);
-        }
-        
-        .product-img {
-            height: 300px;
-            width: 100%;
-            object-fit: cover;
-        }
-        
-        .product-info {
-            padding: 1.5rem;
-        }
-        
-        footer {
-            background-color: var(--dark);
-            color: white;
-            padding: 3rem 2rem;
-            text-align: center;
-        }
-        
-        @media (max-width: 768px) {
-            .hero-content h1 {
-                font-size: 2.5rem;
-            }
-            
-            .products {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jyoti Cloths - Premium Saree, Suit aur Kurti | Maaon ke liye</title>
+<meta name="description" content="Jyoti Cloths - Maaon ke liye premium saree, salwar suit aur kurti. Ghar baithe WhatsApp par order karein, Cash on Delivery uplabdh.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+:root{
+  --gold:#b8860b; --gold-light:#d4af37; --cream:#fffaf0; --maroon:#6d1f2c;
+  --dark:#2b2118; --grey:#6b6259; --green:#25d366;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;color:var(--dark);background:var(--cream)}
+h1,h2,h3,.logo{font-family:'Playfair Display',serif}
+.topbar{background:var(--maroon);color:#fff;text-align:center;padding:.5rem 1rem;font-size:.85rem;letter-spacing:.03em}
+.navbar{background:rgba(255,250,240,.97);box-shadow:0 2px 14px rgba(0,0,0,.08);padding:.9rem 1.4rem;position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:1.7rem;font-weight:700;color:var(--maroon);text-decoration:none}
+.logo span{color:var(--gold)}
+.nav-links a{color:var(--dark);text-decoration:none;margin-left:1.4rem;font-weight:500;font-size:.95rem}
+.nav-links a:hover{color:var(--gold)}
+@media(max-width:640px){.nav-links{display:none}}
+.hero{background:linear-gradient(rgba(43,20,10,.55),rgba(43,20,10,.55)),url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1400&q=80');background-size:cover;background-position:center;min-height:78vh;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:3rem 1.2rem}
+.hero h1{font-size:3.2rem;line-height:1.15;margin-bottom:1rem}
+.hero p{font-size:1.15rem;font-weight:300;margin-bottom:2rem}
+@media(max-width:640px){.hero h1{font-size:2.1rem}}
+.btn{padding:.85rem 2.1rem;border-radius:50px;font-weight:600;text-decoration:none;display:inline-block;margin:.3rem;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-light),var(--gold));color:#fff}
+.btn-wa{background:var(--green);color:#fff}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:1.2rem;padding:1.6rem 1rem;background:#fff;border-bottom:1px solid #f0e4cf}
+.trust div{text-align:center;font-size:.9rem;color:var(--grey);min-width:130px}
+.trust i{font-size:1.5rem;color:var(--gold);display:block;margin-bottom:.35rem}
+.section{padding:4rem 1.4rem;max-width:1180px;margin:0 auto}
+.section-title{text-align:center;font-size:2.3rem;color:var(--maroon);margin-bottom:.5rem}
+.section-sub{text-align:center;color:var(--grey);margin-bottom:2.6rem}
+.filters{text-align:center;margin-bottom:2rem}
+.filters button{border:1.5px solid var(--gold);background:transparent;color:var(--maroon);padding:.5rem 1.4rem;border-radius:50px;margin:.25rem;font-weight:600;cursor:pointer;font-family:'Poppins',sans-serif}
+.filters button.active{background:var(--maroon);color:#fff;border-color:var(--maroon)}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.8rem}
+.product-card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 22px rgba(80,50,10,.10);transition:transform .25s}
+.product-card:hover{transform:translateY(-8px)}
+.product-img{height:320px;width:100%;object-fit:cover;display:block}
+.product-info{padding:1.2rem 1.3rem 1.4rem}
+.product-info h3{font-size:1.12rem;margin-bottom:.35rem}
+.price{font-size:1.25rem;font-weight:700;color:var(--maroon)}
+.old-price{text-decoration:line-through;color:#b3a696;font-weight:400;font-size:1rem;margin-left:.4rem}
+.off{background:#e9f7ee;color:#1d7a3d;font-size:.78rem;font-weight:700;padding:.15rem .5rem;border-radius:6px;margin-left:.4rem}
+.cod{font-size:.82rem;color:var(--grey);margin:.35rem 0 .9rem}
+.order-btn{display:block;text-align:center;background:var(--green);color:#fff;text-decoration:none;padding:.75rem;border-radius:50px;font-weight:600}
+.about{background:#fff;border-top:1px solid #f0e4cf;border-bottom:1px solid #f0e4cf}
+.about-inner{max-width:820px;margin:0 auto;text-align:center;line-height:1.8;color:#4a4036}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.6rem;text-align:center}
+.step{background:#fff;border-radius:16px;padding:2rem 1.4rem;box-shadow:0 6px 22px rgba(80,50,10,.08)}
+.step i{font-size:2rem;color:var(--gold);margin-bottom:.8rem}
+.step h3{margin-bottom:.5rem;color:var(--maroon)}
+.step p{color:var(--grey);font-size:.93rem;line-height:1.6}
+footer{background:var(--dark);color:#e8ddd0;padding:3rem 1.4rem 2rem;text-align:center}
+footer h2{color:#fff;margin-bottom:.4rem}
+footer a{color:#e8ddd0;text-decoration:none}
+.social a{font-size:1.5rem;margin:0 .6rem}
+.wa-float{position:fixed;right:18px;bottom:18px;background:var(--green);color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.8rem;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:200;text-decoration:none}
+</style>
 </head>
 <body>
-    <nav class="navbar">
-        <a href="#" class="logo">Jyoti Cloths</a>
-    </nav>
-    
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Premium Ethnic Wear for Mothers</h1>
-            <p>Handcrafted with love and tradition</p>
-            <a href="#products" class="btn btn-primary">Shop Now</a>
-        </div>
-    </section>
-    
-    <section class="section" id="about">
-        <h2 class="section-title">Our Story</h2>
-        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
-            <p>Jyoti Cloths was born from a daughter's love for her mother, bringing together traditional craftsmanship with contemporary designs. Each piece is thoughtfully curated to celebrate the grace and elegance of motherhood.</p>
-        </div>
-    </section>
-    
-    <section class="section" id="products">
-        <h2 class="section-title">Our Collections</h2>
-        <div class="products">
-            <div class="product-card" onclick="sendWhatsAppMessage('Women Navy Blue & White Printed Flared Palazzos', '₹1299', 'https://sumityadav6.github.io/Premium-ethnic-wear-for-mothers/images/scrnli_3jaeaoxwh3I22Y.png')">
-                <img src="images\scrnli_3jaeaoxwh3I22Y.png" alt="Palazzos Collection" class="product-img">
-                <div class="product-info">
-                    <h3>Women Navy Blue & White Printed Flared Palazzos</h3>
-                    <p>₹1299</p>
-                    <div class="btn btn-primary">Enquire Now</div>
-                </div>
-            </div>
-            
-            <div class="product-card" onclick="sendWhatsAppMessage('Saree', '₹2999', 'https://sumityadav6.github.io/Premium-ethnic-wear-for-mothers/images/scrnli_4FxU4uXt128W71.png')">
-                <img src="images\scrnli_4FxU4uXt128W71.png" alt="saree" class="product-img">
-                <div class="product-info">
-                    <h3>Saree</h3>
-                    <p>₹2999</p>
-                    <div class="btn btn-primary">Enquire Now</div>
-                </div>
-            </div>
-            
-            <div class="product-card" onclick="sendWhatsAppMessage('Women Blue Pure Cotton Kurta Sets', '₹1599', 'https://sumityadav6.github.io/Premium-ethnic-wear-for-mothers/images/scrnli_OBGUrw8hd3Dk9R.png')">
-                <img src="images\scrnli_OBGUrw8hd3Dk9R.png" alt="Kurtis" class="product-img">
-                <div class="product-info">
-                    <h3>Women Blue Pure Cotton Kurta Sets</h3>
-                    <p>₹1599</p>
-                    <div class="btn btn-primary">Enquire Now</div>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <footer>
-        <h2>Jyoti Cloths</h2>
-        <p>Premium Ethnic Wear for Mothers</p>
-        <div style="margin: 1.5rem 0;">
-            <a href="#" style="color: white; margin: 0 0.5rem;"><i class="fab fa-instagram"></i></a>
-            <a href="#" style="color: white; margin: 0 0.5rem;"><i class="fab fa-facebook"></i></a>
-            <a href="https://wa.me/918058301087" style="color: white; margin: 0 0.5rem;"><i class="fab fa-whatsapp"></i></a>
-        </div>
-        <p>© 2023 Jyoti Cloths. All rights reserved.</p>
-    </footer>
-    
-    <script>
-        // WhatsApp Integration Function
-        function sendWhatsAppMessage(productName, price, imageUrl) {
-            // Replace with your WhatsApp number (with country code, remove +)
-            const whatsappNumber = "918058301087";
-            
-            // Customize your message
-            const message = `Hello Jyoti Cloths!%0A%0AI'm interested in this product:%0A%0A*${productName}*%0A*Price:* ${price}%0A%0ACan you share more details?%0A%0AProduct Image: ${imageUrl}`;
-            
-            // Open WhatsApp with pre-filled message
-            window.open(`https://wa.me/${whatsappNumber}?text=${message}`, '_blank');
-        }
-        
-        // Make entire product card clickable
-        document.querySelectorAll('.product-card').forEach(card => {
-            card.style.cursor = 'pointer';
-        });
-    </script>
+<div class="topbar">Poore Bharat mein Free Shipping &nbsp;|&nbsp; Cash on Delivery Uplabdh</div>
+<nav class="navbar">
+  <a href="#" class="logo">Jyoti <span>Cloths</span></a>
+  <div class="nav-links">
+    <a href="#products">Collections</a>
+    <a href="#about">Hamari Kahani</a>
+    <a href="#order">Order Kaise Karein</a>
+    <a href="https://wa.me/918058301087" target="_blank">WhatsApp</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div>
+    <h1>Maa ke liye Premium<br>Saree, Suit aur Kurti</h1>
+    <p>Parampara ka saath, aaj ka andaaz — ghar baithe order karein</p>
+    <a href="#products" class="btn btn-gold">Abhi Dekhein</a>
+    <a href="https://wa.me/918058301087?text=Namaste%20Jyoti%20Cloths!%20Mujhe%20kapdon%20ki%20jaankari%20chahiye." class="btn btn-wa" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Order</a>
+  </div>
+</section>
+
+<div class="trust">
+  <div><i class="fas fa-gem"></i>Premium Quality</div>
+  <div><i class="fas fa-truck"></i>Free Shipping</div>
+  <div><i class="fas fa-money-bill-wave"></i>Cash on Delivery</div>
+  <div><i class="fas fa-exchange-alt"></i>Aasaan Exchange</div>
+</div>
+
+<section class="section" id="products">
+  <h2 class="section-title">Hamari Collections</h2>
+  <p class="section-sub">Pasand karein aur WhatsApp par order karein — paisa kapda milne par</p>
+  <div class="filters">
+    <button class="active" onclick="filterProducts('all',this)">Sab</button>
+    <button onclick="filterProducts('saree',this)">Saree</button>
+    <button onclick="filterProducts('suit',this)">Suit</button>
+    <button onclick="filterProducts('kurti',this)">Kurti</button>
+  </div>
+  <div class="products" id="productGrid"></div>
+</section>
+
+<section class="about" id="about">
+  <div class="section">
+    <h2 class="section-title">Hamari Kahani</h2>
+    <p class="section-sub">Ek maa ke haathon se, har maa ke liye</p>
+    <div class="about-inner">
+      <p>Jyoti Cloths ki shuruaat ek maa ke sapne se hui — har maa ko sundar, aaramdayak aur sahi daam ke kapde milne chahiye. Har saree, suit aur kurti hum khud pasand karke laate hain, taaki aapko wahi mile jo hum apne ghar ke liye chunein.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="order">
+  <h2 class="section-title">Order Kaise Karein</h2>
+  <p class="section-sub">Sirf 3 aasaan kadam</p>
+  <div class="steps">
+    <div class="step"><i class="fas fa-tshirt"></i><h3>1. Pasand Karein</h3><p>Upar se apna pasandeeda kapda chunein aur "WhatsApp par Order" dabayein.</p></div>
+    <div class="step"><i class="fab fa-whatsapp"></i><h3>2. WhatsApp par Baat</h3><p>Size aur rang confirm karein. Hum aapka naam aur pata le lenge.</p></div>
+    <div class="step"><i class="fas fa-home"></i><h3>3. Ghar par Delivery</h3><p>Kapda ghar pahunchega, paisa tabhi dein — Cash on Delivery.</p></div>
+  </div>
+</section>
+
+<footer>
+  <h2>Jyoti Cloths</h2>
+  <p>Maaon ke liye Premium Ethnic Wear</p>
+  <p style="margin:1rem 0">Order ke liye WhatsApp karein: <a href="https://wa.me/918058301087" target="_blank"><strong>+91 80583 01087</strong></a></p>
+  <div class="social">
+    <a href="https://wa.me/918058301087" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  </div>
+  <p style="margin-top:1.4rem;font-size:.85rem;color:#b3a696">© 2026 Jyoti Cloths. All rights reserved.</p>
+</footer>
+
+<a class="wa-float" href="https://wa.me/918058301087?text=Namaste%20Jyoti%20Cloths!" target="_blank"><i class="fab fa-whatsapp"></i></a>
+
+<script>
+const WA = "918058301087";
+const products = [
+  {name:"Women Navy Blue & White Printed Flared Palazzos", price:1299, old:1899, cat:"kurti", img:"images/scrnli_3jaeaoxwh3I22Y.png"},
+  {name:"Premium Saree", price:2999, old:4299, cat:"saree", img:"images/scrnli_4FxU4uXt128W71.png"},
+  {name:"Women Blue Pure Cotton Kurta Set", price:1599, old:2299, cat:"suit", img:"images/scrnli_OBGUrw8hd3Dk9R.png"}
+];
+function render(list){
+  document.getElementById('productGrid').innerHTML = list.map(p=>{
+    const off = Math.round((1-p.price/p.old)*100);
+    const msg = encodeURIComponent("Namaste Jyoti Cloths!\n\nMujhe ye kapda chahiye:\n*"+p.name+"*\n*Daam:* ₹"+p.price+"\n\nKripya size aur rang ki jaankari dein.");
+    return `<div class="product-card">
+      <img src="${p.img}" alt="${p.name}" class="product-img">
+      <div class="product-info">
+        <h3>${p.name}</h3>
+        <span class="price">₹${p.price.toLocaleString('en-IN')}</span><span class="old-price">₹${p.old.toLocaleString('en-IN')}</span><span class="off">${off}% OFF</span>
+        <p class="cod">Free Shipping | Cash on Delivery</p>
+        <a class="order-btn" href="https://wa.me/${WA}?text=${msg}" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp par Order</a>
+      </div>
+    </div>`;
+  }).join('');
+}
+function filterProducts(cat, btn){
+  document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  render(cat==='all' ? products : products.filter(p=>p.cat===cat));
+}
+render(products);
+</script>
 </body>
 </html>

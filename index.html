@@ -142,15 +142,12 @@ const products = [
   {name:"Lavender Rayon 3 Piece Suit", price:899, old:1399, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/078c600c-ec8f-40bd-bd09-f0c3eae2cc94.webp?w=480"},
   {name:"Black Floral 3 Piece Suit", price:799, old:1199, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/40b793cc-30f8-402a-a821-40372f28c0ab.webp?w=480"},
   {name:"Olive Floral Coord Set", price:1499, old:2199, cat:"suit", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/64fb638c-5bde-4f0b-a330-5e0ebf930778.webp?w=480"},
-  {name:"Blue Cotton Kurti", price:499, old:799, cat:"kurti", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/c684e71d-f25d-41b5-a1fb-fb31f9a31dd7.webp?w=480"},
-  {name:"Women Navy Blue & White Printed Flared Palazzos", price:1299, old:1899, cat:"kurti", img:"images/scrnli_3jaeaoxwh3I22Y.png"},
-  {name:"Premium Saree", price:2999, old:4299, cat:"saree", img:"images/scrnli_4FxU4uXt128W71.png"},
-  {name:"Women Blue Pure Cotton Kurta Set", price:1599, old:2299, cat:"suit", img:"images/scrnli_OBGUrw8hd3Dk9R.png"}
+  {name:"Blue Cotton Kurti", price:499, old:799, cat:"kurti", img:"https://dwarkeshsurat.com/api/files/dwarkesh-catalogue/products/c684e71d-f25d-41b5-a1fb-fb31f9a31dd7.webp?w=480"}
 ];
 function render(list){
   document.getElementById('productGrid').innerHTML = list.map(p=>{
     const off = Math.round((1-p.price/p.old)*100);
-    const msg = encodeURIComponent("Namaste Jyoti Cloths!\n\nMujhe ye kapda chahiye:\n*"+p.name+"*\n*Daam:* ₹"+p.price+"\n\nKripya size aur rang ki jaankari dein.");
+    const msg = encodeURIComponent("Namaste Jyoti Cloths!\n\nMujhe ye kapda chahiye:\n*"+p.name+"*\n*Daam:* ₹"+p.price+"\n\nKripya size aur rang ki jaankari dein.\n\nPhoto: "+p.img);
     return `<div class="product-card">
       <img src="${p.img}" alt="${p.name}" class="product-img">
       <div class="product-info">
